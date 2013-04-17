@@ -1,6 +1,3 @@
-Mincepie: Lightweight MapReduce on Python
-============================================
-
 How-to documentations:
 
 * [Write your mappers and reducers](/Yangqing/mincepie/wiki/Write-Mappers-and-Reducers/)
