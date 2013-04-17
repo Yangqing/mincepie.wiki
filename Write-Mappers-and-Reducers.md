@@ -19,12 +19,12 @@ Optionally, you can define a `setUp(self)` member function, which does not take 
 
 Reducers
 --------
-In your reducer you need to define the `reduce()` function, which also takes a key and a value (which is a list of values returned by the `map()` function corresponding to the key) and returns the output value for the corresponding key. A simple example, which takes a word and a list of counts produced by the WordCountMapper, looks like this:
+In your reducer you need to define the `reduce()` function. It also takes a key and a list containing values returned by the `map()` function corresponding to the key, and returns the output value for the corresponding key. A simple example, which takes a word and a list of counts produced by the WordCountMapper, looks like this:
 
     class WordCountReducer(mapreducer.BasicReducer):
         """The wordcount reducer"""
-        def reduce(self, key, value):
-            return sum(value)
+        def reduce(self, key, values):
+            return sum(values)
 
 Register your Mapper and Reducer
 --------------------------------
@@ -37,3 +37,17 @@ Alternatively, you can register your mapper as the default mapper so you don't n
     mincepie.mapreducer.REGISTER_DEFAULT_MAPPER(MyAwesomeMapper)
 
 After registration you can define your mapper and reducer in one module, and use it in another script by simply importing the module.
+
+Default Mappers and Reducers
+----------------------------
+
+We have defined a set of simple, default mapper and reducers. Here is a list of them:
+
+<table>
+    <tr><th>Name</th> <th>Output</th></tr>
+    <tr><td>`IdentityMapper`</td> <td>The same key and value pair</td></tr>
+    <tr><td>`IdentityReducer`</td> <td>The same list of values</td></tr>
+    <tr><td>`SumReducer`</td> <td>The sum of the input values</td></tr>
+    <tr><td>`FirstElementReducer`</td> <td>The first element of the value list</td></tr>
+    <tr><td>`NoPassReducer`</td> <td>Nothing</td></tr>
+</table>
