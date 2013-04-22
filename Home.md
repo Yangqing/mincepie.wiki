@@ -1,12 +1,14 @@
+If you would like, you can start with a simple example:
+
+* [WordCount](/Yangqing/mincepie/wiki/wordcount/)
+
 How-to documentations:
 
 * [Write your mappers and reducers](/Yangqing/mincepie/wiki/Write-Mappers-and-Reducers/)
 * [Read and write data](/Yangqing/mincepie/wiki/Read-and-Write-Data/)
 * [Launch your mapreducer](/Yangqing/mincepie/wiki/Launch-Your-Mapreducer/)
 
-and 
 
-* [View some examples](/Yangqing/mincepie/wiki/Examples/)
 
 What mincepie is for
 -------------------------
