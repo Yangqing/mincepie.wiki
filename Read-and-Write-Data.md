@@ -1,6 +1,6 @@
 In a Glance
 -----------
-Readers and writers are defined as derived classes of `mincepie.mapreducer.BasicReader` and `mincepie.mapreducer.BasicWriter` respectively. You can either use the predefined readers and writers for simple tasks, or write your own reader and writer classes that fit your input data.
+Reading and writing data from/to the disk is implemented by the readers and writers. They are defined as derived classes of `mincepie.mapreducer.BasicReader` and `mincepie.mapreducer.BasicWriter` respectively. You can either use the predefined readers and writers for simple tasks, or write your own reader and writer classes that fit your input data.
 
 Readers
 -------
