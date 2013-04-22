@@ -7,8 +7,7 @@ How-to documentations:
 * [Write your mappers and reducers](/Yangqing/mincepie/wiki/Write-Mappers-and-Reducers/)
 * [Read and write data](/Yangqing/mincepie/wiki/Read-and-Write-Data/)
 * [Launch your mapreducer](/Yangqing/mincepie/wiki/Launch-Your-Mapreducer/)
-
-
+* [Write Matlab mappers](/Yangqing/mincepie/wiki/matlab/)
 
 What mincepie is for
 -------------------------
