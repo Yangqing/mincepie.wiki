@@ -36,3 +36,7 @@ If you have OpenMPI and mpi4py installed, you can use `mpirun -n num_mpi_nodes` 
 Launch your Mapreduce with slurm
 --------------------------------
 If you have slurm on your cluster, you can use `--launch=slurm` to start the server and submit a set of jobs to the slurm queue as workers. I am not sure if this will work universally for all cluster settings (I made it mainly for the slurm setting at ICSI), but you can check out the docstring of launch.py for possible arguments for slurm.
+
+Less Frequently Used Flags
+--------------------------
+To be written.
