@@ -38,7 +38,7 @@ Alternatively, you can register your mapper as the default mapper so you don't n
 
 After registration you can define your mapper and reducer in one module, and use it in another script by simply importing the module.
 
-Default Mappers and Reducers
+Predefined Mappers and Reducers
 ----------------------------
 
 We have defined a set of simple, default mapper and reducers. Here is a list of them:
