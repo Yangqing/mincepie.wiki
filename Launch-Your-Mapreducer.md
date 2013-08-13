@@ -31,7 +31,7 @@ Launch your Mapreduce with MPI
 ------------------------------
 If you have OpenMPI and mpi4py installed, you can use `mpirun -n num_mpi_nodes` to start your script with command-line argument `--launch=mpi`. In this case, the MPI root node (rank=0) will serve as the Mapreduce server, and other nodes as the Mapreduce workers. For example, to run wordcount with 1 server and 2 clients with mpi, run:
 
-    mpirun -n 3 python wordcount.py --input=zen.txt
+    mpirun -n 3 python wordcount.py --input=zen.txt --launch=mpi
 
 Launch your Mapreduce with slurm
 --------------------------------
